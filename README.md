@@ -22,4 +22,4 @@ Assembler le tout dans App.js avec flex pour gérer la mise en page.
 
 **Date :** Decembre 2025
 
-**Encadré par :** Pr.Mohamed LACHGHAR
+**Encadré par :** Pr.Mohamed LACHGAR
